@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+.venv
+
+# 环境变量
+.env
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# 向量数据库数据
+chroma_db/
+*.faiss
+*.pkl
+
+# 文档数据
+documents/
+*.pdf
+*.txt
+!test_document.txt
+
+# 日志
+*.log
+
+# 操作系统
+.DS_Store
+Thumbs.db
+
